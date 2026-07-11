@@ -1,0 +1,6 @@
+{
+  "name": "Django Security & OWASP ZAP Lab",
+  "description": "Laboratorium Keamanan Django & Audit OWASP ZAP. Simulator interaktif untuk pengujian kerentanan keamanan Django, simulasi serangan OWASP Top 10, dan audit kode bertenaga AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
